@@ -404,6 +404,7 @@ In summary, Atlantic.net's GPU cloud platform delivers an impressive combination
 | Leadergpu | https://www.leadergpu.com | [pricing :label: ](https://www.leadergpu.com) | - |
 | Nimblebox | https://nimblebox.ai | [pricing :label: ](https://nimblebox.ai/pricing) | Free $10 worth of cloud credits |
 | Nvidia cloud | [Nvidia Cloud GPU](https://www.nvidia.com/en-us/data-center/gpu-cloud-computing/) | - | - |
+| OctaSpace | https://octa.space/ | - | - |
 | One Stop System | https://www.onestopsystems.com | - | - |
 | Paperspace | [https://www.paperspace.com](https://serp.ly/paperspace) | [pricing :label: ](https://serp.ly/paperspace) | [Referal Program Available](https://serp.ly/paperspace) |
 | puzl.ee | https://puzl.ee/gpu-cloud | Rent a fraction of A100 for 0.40EUR/h | Free cloud Kubernetes API, up to 10 GPUs per pod |
